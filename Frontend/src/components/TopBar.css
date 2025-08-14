@@ -1,0 +1,12 @@
+.top-bar {
+  height: 40px; /* adjust as needed */
+  background-color: #202c33; /* WhatsApp dark theme tone */
+  position: fixed; /* so it stays at the top */
+  left: 50px;
+  top: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0;
+  z-index: 1000; /* to keep it above other elements */
+}

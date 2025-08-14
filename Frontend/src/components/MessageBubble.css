@@ -1,0 +1,75 @@
+/* Messages container */
+.chat-messages {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  gap: 4px;
+  color: black;
+  background-color:lightgrey;
+}
+
+/* Base message bubble */
+.message-bubble {
+  max-width: 75%;
+  padding: 1px 12px;
+  margin: 2px 0;
+  display: flex;
+  flex-direction: column;
+  word-wrap: break-word;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 0.9rem;
+  border-radius: 8px;
+  color: #000;
+
+}
+
+/* Sent messages (right side) */
+.message-bubble.sent {
+  background-color: #417916; /* WhatsApp green */
+  align-self: flex-end;      /* Align to right */
+  margin-left: auto;         /* Push to right */
+  text-align: right;
+  border-top-right-radius: 0;
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+/* Sent bubble tail */
+.message-bubble.sent::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: -6px;
+  width: 0;
+  height: 0;
+  border-left: 6px solid #dcf8c6;
+  border-top: 6px solid transparent;
+  border-bottom: 6px solid transparent;
+}
+
+/* Received messages (left side) */
+.message-bubble.received {
+  background-color: #fff;
+  border: 1px solid #e6e6e6;
+  align-self: flex-start;
+  margin-right: auto;
+  text-align: left;
+  border-top-left-radius: 0;
+  border-top-right-radius: 12px;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+/* Received bubble tail */
+.message-bubble.received::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: -6px;
+  width: 0;
+  height: 0;
+  border-right: 6px solid #fff;
+  border-top: 6px solid transparent;
+  border-bottom: 6px solid transparent;
+}
